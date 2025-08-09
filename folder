@@ -1,0 +1,24 @@
+
+soms‑erp/
+│
+├─ README.md
+├─ .gitignore
+│
+├─ sql/
+│   ├─ 01_create_schemas.sql
+│   ├─ 02_master_data.sql
+│   ├─ 03_inventory.sql
+│   ├─ 04_procurement.sql
+│   ├─ 05_sales.sql
+│   ├─ 06_finance.sql
+│   ├─ 07_hr.sql
+│   ├─ 08_audit.sql
+│   ├─ 09_views.sql
+│   └─ 10_sample_data.sql
+│
+├─ scripts/
+│   └─ create_gl_partitions.sql
+│
+└─ docs/
+    ├─ architecture.md
+    └─ data_dictionary.md
